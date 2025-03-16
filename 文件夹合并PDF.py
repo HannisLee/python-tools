@@ -2,7 +2,7 @@ import os
 from PyPDF2 import PdfMerger
 
 # 定义文件夹路径
-folder_path = r'D:\Dev\PythonTools\PDF'  # 替换为你的文件夹路径
+folder_path = r'output'  # 替换为你的文件夹路径
 
 # 获取文件夹内的所有PDF文件，按文件名排序
 pdf_files = sorted([f for f in os.listdir(folder_path) if f.endswith('.pdf')])

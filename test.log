@@ -1,0 +1,1157 @@
+nohup: ignoring input
+Starting testing for p=0
+=======================>(Begin) Config of training<======================
+{
+    "train": {
+        "params": {
+            "batch_size": 512,
+            "epoch": 80,
+            "lr": 0.0005,
+            "decay": 0.5,
+            "decay_step": 60,
+            "warmup": 5
+        },
+        "save": {
+            "metapath": "/home/sqr/Code/GazeTR/exp/Transformer-6layers-CAFM-3dAngularLoss-bs512",
+            "folder": "mpii",
+            "model_name": "trans6-CAFM-3dAngularLoss-bs512",
+            "step": 10
+        },
+        "data": {
+            "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+            "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+            "header": true,
+            "name": "mpii",
+            "isFolder": true
+        },
+        "pretrain": {
+            "enable": false,
+            "path": "/userhome/share_hosts/work/Transformer/ComTrans/exp/Transformer-6layers/eth/checkpoint/Iter_50_trans6.pt",
+            "device": 0
+        },
+        "device": 1,
+        "reader": "reader"
+    }
+}
+=======================>(End) Config of training<======================
+
+=======================>(Begin) Config for test<======================
+{
+    "load": {
+        "begin_step": 10,
+        "end_step": 80,
+        "steps": 10
+    },
+    "data": {
+        "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+        "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+        "name": "mpii",
+        "header": true,
+        "isFolder": true
+    },
+    "savename": "evaluation",
+    "device": 0,
+    "reader": "reader",
+    "person": 0
+}
+=======================>(End) Config for test<======================
+-- [Read Data]: Source: ['/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label/p00.label']
+-- [Read Data]: Total num: 3000
+Test 10
+tester/leave-CAFM-3dAngularLoss.py:51: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  statedict = torch.load(
+[10] Total Num: 3000, avg: 3.1969064708117183
+Test 20
+[20] Total Num: 3000, avg: 2.8428686159815917
+Test 30
+[30] Total Num: 3000, avg: 3.024486508713081
+Test 40
+[40] Total Num: 3000, avg: 2.7376581827204407
+Test 50
+[50] Total Num: 3000, avg: 2.8494635064270395
+Test 60
+[60] Total Num: 3000, avg: 2.5511395518341464
+Test 70
+[70] Total Num: 3000, avg: 2.1555973870279437
+Test 80
+[80] Total Num: 3000, avg: 2.060039529305338
+Completed testing for p=0
+Starting testing for p=1
+=======================>(Begin) Config of training<======================
+{
+    "train": {
+        "params": {
+            "batch_size": 512,
+            "epoch": 80,
+            "lr": 0.0005,
+            "decay": 0.5,
+            "decay_step": 60,
+            "warmup": 5
+        },
+        "save": {
+            "metapath": "/home/sqr/Code/GazeTR/exp/Transformer-6layers-CAFM-3dAngularLoss-bs512",
+            "folder": "mpii",
+            "model_name": "trans6-CAFM-3dAngularLoss-bs512",
+            "step": 10
+        },
+        "data": {
+            "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+            "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+            "header": true,
+            "name": "mpii",
+            "isFolder": true
+        },
+        "pretrain": {
+            "enable": false,
+            "path": "/userhome/share_hosts/work/Transformer/ComTrans/exp/Transformer-6layers/eth/checkpoint/Iter_50_trans6.pt",
+            "device": 0
+        },
+        "device": 1,
+        "reader": "reader"
+    }
+}
+=======================>(End) Config of training<======================
+
+=======================>(Begin) Config for test<======================
+{
+    "load": {
+        "begin_step": 10,
+        "end_step": 80,
+        "steps": 10
+    },
+    "data": {
+        "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+        "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+        "name": "mpii",
+        "header": true,
+        "isFolder": true
+    },
+    "savename": "evaluation",
+    "device": 0,
+    "reader": "reader",
+    "person": 1
+}
+=======================>(End) Config for test<======================
+-- [Read Data]: Source: ['/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label/p01.label']
+-- [Read Data]: Total num: 3000
+Test 10
+tester/leave-CAFM-3dAngularLoss.py:51: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  statedict = torch.load(
+[10] Total Num: 3000, avg: 4.922486730242556
+Test 20
+[20] Total Num: 3000, avg: 4.027187828581358
+Test 30
+[30] Total Num: 3000, avg: 4.48723187796053
+Test 40
+[40] Total Num: 3000, avg: 3.1751460911806824
+Test 50
+[50] Total Num: 3000, avg: 3.417543822193813
+Test 60
+[60] Total Num: 3000, avg: 2.8754288413714675
+Test 70
+[70] Total Num: 3000, avg: 3.9748173594605474
+Test 80
+[80] Total Num: 3000, avg: 3.6486196674499425
+Completed testing for p=1
+Starting testing for p=2
+=======================>(Begin) Config of training<======================
+{
+    "train": {
+        "params": {
+            "batch_size": 512,
+            "epoch": 80,
+            "lr": 0.0005,
+            "decay": 0.5,
+            "decay_step": 60,
+            "warmup": 5
+        },
+        "save": {
+            "metapath": "/home/sqr/Code/GazeTR/exp/Transformer-6layers-CAFM-3dAngularLoss-bs512",
+            "folder": "mpii",
+            "model_name": "trans6-CAFM-3dAngularLoss-bs512",
+            "step": 10
+        },
+        "data": {
+            "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+            "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+            "header": true,
+            "name": "mpii",
+            "isFolder": true
+        },
+        "pretrain": {
+            "enable": false,
+            "path": "/userhome/share_hosts/work/Transformer/ComTrans/exp/Transformer-6layers/eth/checkpoint/Iter_50_trans6.pt",
+            "device": 0
+        },
+        "device": 1,
+        "reader": "reader"
+    }
+}
+=======================>(End) Config of training<======================
+
+=======================>(Begin) Config for test<======================
+{
+    "load": {
+        "begin_step": 10,
+        "end_step": 80,
+        "steps": 10
+    },
+    "data": {
+        "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+        "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+        "name": "mpii",
+        "header": true,
+        "isFolder": true
+    },
+    "savename": "evaluation",
+    "device": 0,
+    "reader": "reader",
+    "person": 2
+}
+=======================>(End) Config for test<======================
+-- [Read Data]: Source: ['/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label/p02.label']
+-- [Read Data]: Total num: 3000
+Test 10
+tester/leave-CAFM-3dAngularLoss.py:51: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  statedict = torch.load(
+[10] Total Num: 3000, avg: 7.8990811286115195
+Test 20
+[20] Total Num: 3000, avg: 6.544953673461221
+Test 30
+[30] Total Num: 3000, avg: 6.27294888717305
+Test 40
+[40] Total Num: 3000, avg: 5.058175186273388
+Test 50
+[50] Total Num: 3000, avg: 7.531404574342746
+Test 60
+[60] Total Num: 3000, avg: 6.930211657630443
+Test 70
+[70] Total Num: 3000, avg: 6.5378215318663955
+Test 80
+[80] Total Num: 3000, avg: 5.755353347546223
+Completed testing for p=2
+Starting testing for p=3
+=======================>(Begin) Config of training<======================
+{
+    "train": {
+        "params": {
+            "batch_size": 512,
+            "epoch": 80,
+            "lr": 0.0005,
+            "decay": 0.5,
+            "decay_step": 60,
+            "warmup": 5
+        },
+        "save": {
+            "metapath": "/home/sqr/Code/GazeTR/exp/Transformer-6layers-CAFM-3dAngularLoss-bs512",
+            "folder": "mpii",
+            "model_name": "trans6-CAFM-3dAngularLoss-bs512",
+            "step": 10
+        },
+        "data": {
+            "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+            "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+            "header": true,
+            "name": "mpii",
+            "isFolder": true
+        },
+        "pretrain": {
+            "enable": false,
+            "path": "/userhome/share_hosts/work/Transformer/ComTrans/exp/Transformer-6layers/eth/checkpoint/Iter_50_trans6.pt",
+            "device": 0
+        },
+        "device": 1,
+        "reader": "reader"
+    }
+}
+=======================>(End) Config of training<======================
+
+=======================>(Begin) Config for test<======================
+{
+    "load": {
+        "begin_step": 10,
+        "end_step": 80,
+        "steps": 10
+    },
+    "data": {
+        "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+        "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+        "name": "mpii",
+        "header": true,
+        "isFolder": true
+    },
+    "savename": "evaluation",
+    "device": 0,
+    "reader": "reader",
+    "person": 3
+}
+=======================>(End) Config for test<======================
+-- [Read Data]: Source: ['/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label/p03.label']
+-- [Read Data]: Total num: 3000
+Test 10
+tester/leave-CAFM-3dAngularLoss.py:51: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  statedict = torch.load(
+[10] Total Num: 3000, avg: 4.810341753062469
+Test 20
+[20] Total Num: 3000, avg: 4.317875296001525
+Test 30
+[30] Total Num: 3000, avg: 4.844968074508089
+Test 40
+[40] Total Num: 3000, avg: 4.857125828496163
+Test 50
+[50] Total Num: 3000, avg: 3.997672884662795
+Test 60
+[60] Total Num: 3000, avg: 5.04463350984688
+Test 70
+[70] Total Num: 3000, avg: 4.6891716374838595
+Test 80
+[80] Total Num: 3000, avg: 4.209246106139506
+Completed testing for p=3
+Starting testing for p=4
+=======================>(Begin) Config of training<======================
+{
+    "train": {
+        "params": {
+            "batch_size": 512,
+            "epoch": 80,
+            "lr": 0.0005,
+            "decay": 0.5,
+            "decay_step": 60,
+            "warmup": 5
+        },
+        "save": {
+            "metapath": "/home/sqr/Code/GazeTR/exp/Transformer-6layers-CAFM-3dAngularLoss-bs512",
+            "folder": "mpii",
+            "model_name": "trans6-CAFM-3dAngularLoss-bs512",
+            "step": 10
+        },
+        "data": {
+            "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+            "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+            "header": true,
+            "name": "mpii",
+            "isFolder": true
+        },
+        "pretrain": {
+            "enable": false,
+            "path": "/userhome/share_hosts/work/Transformer/ComTrans/exp/Transformer-6layers/eth/checkpoint/Iter_50_trans6.pt",
+            "device": 0
+        },
+        "device": 1,
+        "reader": "reader"
+    }
+}
+=======================>(End) Config of training<======================
+
+=======================>(Begin) Config for test<======================
+{
+    "load": {
+        "begin_step": 10,
+        "end_step": 80,
+        "steps": 10
+    },
+    "data": {
+        "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+        "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+        "name": "mpii",
+        "header": true,
+        "isFolder": true
+    },
+    "savename": "evaluation",
+    "device": 0,
+    "reader": "reader",
+    "person": 4
+}
+=======================>(End) Config for test<======================
+-- [Read Data]: Source: ['/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label/p04.label']
+-- [Read Data]: Total num: 3000
+Test 10
+tester/leave-CAFM-3dAngularLoss.py:51: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  statedict = torch.load(
+[10] Total Num: 3000, avg: 4.3741479186026435
+Test 20
+[20] Total Num: 3000, avg: 3.166163540566601
+Test 30
+[30] Total Num: 3000, avg: 3.2225656772534337
+Test 40
+[40] Total Num: 3000, avg: 3.680117336241409
+Test 50
+[50] Total Num: 3000, avg: 3.1385726481256833
+Test 60
+[60] Total Num: 3000, avg: 3.222628928702691
+Test 70
+[70] Total Num: 3000, avg: 3.1410389617440924
+Test 80
+[80] Total Num: 3000, avg: 3.11149383098888
+Completed testing for p=4
+Starting testing for p=5
+=======================>(Begin) Config of training<======================
+{
+    "train": {
+        "params": {
+            "batch_size": 512,
+            "epoch": 80,
+            "lr": 0.0005,
+            "decay": 0.5,
+            "decay_step": 60,
+            "warmup": 5
+        },
+        "save": {
+            "metapath": "/home/sqr/Code/GazeTR/exp/Transformer-6layers-CAFM-3dAngularLoss-bs512",
+            "folder": "mpii",
+            "model_name": "trans6-CAFM-3dAngularLoss-bs512",
+            "step": 10
+        },
+        "data": {
+            "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+            "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+            "header": true,
+            "name": "mpii",
+            "isFolder": true
+        },
+        "pretrain": {
+            "enable": false,
+            "path": "/userhome/share_hosts/work/Transformer/ComTrans/exp/Transformer-6layers/eth/checkpoint/Iter_50_trans6.pt",
+            "device": 0
+        },
+        "device": 1,
+        "reader": "reader"
+    }
+}
+=======================>(End) Config of training<======================
+
+=======================>(Begin) Config for test<======================
+{
+    "load": {
+        "begin_step": 10,
+        "end_step": 80,
+        "steps": 10
+    },
+    "data": {
+        "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+        "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+        "name": "mpii",
+        "header": true,
+        "isFolder": true
+    },
+    "savename": "evaluation",
+    "device": 0,
+    "reader": "reader",
+    "person": 5
+}
+=======================>(End) Config for test<======================
+-- [Read Data]: Source: ['/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label/p05.label']
+-- [Read Data]: Total num: 3000
+Test 10
+tester/leave-CAFM-3dAngularLoss.py:51: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  statedict = torch.load(
+[10] Total Num: 3000, avg: 3.9009509033855734
+Test 20
+[20] Total Num: 3000, avg: 4.5935081516128475
+Test 30
+[30] Total Num: 3000, avg: 4.25233650463711
+Test 40
+[40] Total Num: 3000, avg: 3.9799420318038545
+Test 50
+[50] Total Num: 3000, avg: 3.7983460559726585
+Test 60
+[60] Total Num: 3000, avg: 3.7296151676679306
+Test 70
+[70] Total Num: 3000, avg: 4.312772744537025
+Test 80
+[80] Total Num: 3000, avg: 3.8895367669455627
+Completed testing for p=5
+Starting testing for p=6
+=======================>(Begin) Config of training<======================
+{
+    "train": {
+        "params": {
+            "batch_size": 512,
+            "epoch": 80,
+            "lr": 0.0005,
+            "decay": 0.5,
+            "decay_step": 60,
+            "warmup": 5
+        },
+        "save": {
+            "metapath": "/home/sqr/Code/GazeTR/exp/Transformer-6layers-CAFM-3dAngularLoss-bs512",
+            "folder": "mpii",
+            "model_name": "trans6-CAFM-3dAngularLoss-bs512",
+            "step": 10
+        },
+        "data": {
+            "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+            "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+            "header": true,
+            "name": "mpii",
+            "isFolder": true
+        },
+        "pretrain": {
+            "enable": false,
+            "path": "/userhome/share_hosts/work/Transformer/ComTrans/exp/Transformer-6layers/eth/checkpoint/Iter_50_trans6.pt",
+            "device": 0
+        },
+        "device": 1,
+        "reader": "reader"
+    }
+}
+=======================>(End) Config of training<======================
+
+=======================>(Begin) Config for test<======================
+{
+    "load": {
+        "begin_step": 10,
+        "end_step": 80,
+        "steps": 10
+    },
+    "data": {
+        "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+        "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+        "name": "mpii",
+        "header": true,
+        "isFolder": true
+    },
+    "savename": "evaluation",
+    "device": 0,
+    "reader": "reader",
+    "person": 6
+}
+=======================>(End) Config for test<======================
+-- [Read Data]: Source: ['/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label/p06.label']
+-- [Read Data]: Total num: 3000
+Test 10
+tester/leave-CAFM-3dAngularLoss.py:51: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  statedict = torch.load(
+[10] Total Num: 3000, avg: 4.797590552853443
+Test 20
+[20] Total Num: 3000, avg: 3.5270653763543067
+Test 30
+[30] Total Num: 3000, avg: 3.4726083309380344
+Test 40
+[40] Total Num: 3000, avg: 4.193061395908817
+Test 50
+[50] Total Num: 3000, avg: 3.2901369626951116
+Test 60
+[60] Total Num: 3000, avg: 3.5289271638496347
+Test 70
+[70] Total Num: 3000, avg: 3.5963526641169676
+Test 80
+[80] Total Num: 3000, avg: 3.566222950100629
+Completed testing for p=6
+Starting testing for p=7
+=======================>(Begin) Config of training<======================
+{
+    "train": {
+        "params": {
+            "batch_size": 512,
+            "epoch": 80,
+            "lr": 0.0005,
+            "decay": 0.5,
+            "decay_step": 60,
+            "warmup": 5
+        },
+        "save": {
+            "metapath": "/home/sqr/Code/GazeTR/exp/Transformer-6layers-CAFM-3dAngularLoss-bs512",
+            "folder": "mpii",
+            "model_name": "trans6-CAFM-3dAngularLoss-bs512",
+            "step": 10
+        },
+        "data": {
+            "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+            "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+            "header": true,
+            "name": "mpii",
+            "isFolder": true
+        },
+        "pretrain": {
+            "enable": false,
+            "path": "/userhome/share_hosts/work/Transformer/ComTrans/exp/Transformer-6layers/eth/checkpoint/Iter_50_trans6.pt",
+            "device": 0
+        },
+        "device": 1,
+        "reader": "reader"
+    }
+}
+=======================>(End) Config of training<======================
+
+=======================>(Begin) Config for test<======================
+{
+    "load": {
+        "begin_step": 10,
+        "end_step": 80,
+        "steps": 10
+    },
+    "data": {
+        "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+        "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+        "name": "mpii",
+        "header": true,
+        "isFolder": true
+    },
+    "savename": "evaluation",
+    "device": 0,
+    "reader": "reader",
+    "person": 7
+}
+=======================>(End) Config for test<======================
+-- [Read Data]: Source: ['/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label/p07.label']
+-- [Read Data]: Total num: 3000
+Test 10
+tester/leave-CAFM-3dAngularLoss.py:51: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  statedict = torch.load(
+[10] Total Num: 3000, avg: 5.454016195134678
+Test 20
+[20] Total Num: 3000, avg: 5.331098236224418
+Test 30
+[30] Total Num: 3000, avg: 5.3378610187333315
+Test 40
+[40] Total Num: 3000, avg: 5.076245180026328
+Test 50
+[50] Total Num: 3000, avg: 5.070747536768274
+Test 60
+[60] Total Num: 3000, avg: 4.917283353764818
+Test 70
+[70] Total Num: 3000, avg: 4.879616680405316
+Test 80
+[80] Total Num: 3000, avg: 4.921428463273256
+Completed testing for p=7
+Starting testing for p=8
+=======================>(Begin) Config of training<======================
+{
+    "train": {
+        "params": {
+            "batch_size": 512,
+            "epoch": 80,
+            "lr": 0.0005,
+            "decay": 0.5,
+            "decay_step": 60,
+            "warmup": 5
+        },
+        "save": {
+            "metapath": "/home/sqr/Code/GazeTR/exp/Transformer-6layers-CAFM-3dAngularLoss-bs512",
+            "folder": "mpii",
+            "model_name": "trans6-CAFM-3dAngularLoss-bs512",
+            "step": 10
+        },
+        "data": {
+            "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+            "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+            "header": true,
+            "name": "mpii",
+            "isFolder": true
+        },
+        "pretrain": {
+            "enable": false,
+            "path": "/userhome/share_hosts/work/Transformer/ComTrans/exp/Transformer-6layers/eth/checkpoint/Iter_50_trans6.pt",
+            "device": 0
+        },
+        "device": 1,
+        "reader": "reader"
+    }
+}
+=======================>(End) Config of training<======================
+
+=======================>(Begin) Config for test<======================
+{
+    "load": {
+        "begin_step": 10,
+        "end_step": 80,
+        "steps": 10
+    },
+    "data": {
+        "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+        "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+        "name": "mpii",
+        "header": true,
+        "isFolder": true
+    },
+    "savename": "evaluation",
+    "device": 0,
+    "reader": "reader",
+    "person": 8
+}
+=======================>(End) Config for test<======================
+-- [Read Data]: Source: ['/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label/p08.label']
+-- [Read Data]: Total num: 3000
+Test 10
+tester/leave-CAFM-3dAngularLoss.py:51: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  statedict = torch.load(
+[10] Total Num: 3000, avg: 4.975801207929697
+Test 20
+[20] Total Num: 3000, avg: 4.664559994726271
+Test 30
+[30] Total Num: 3000, avg: 4.93365512585789
+Test 40
+[40] Total Num: 3000, avg: 4.513739612502663
+Test 50
+[50] Total Num: 3000, avg: 4.584321490761823
+Test 60
+[60] Total Num: 3000, avg: 4.623384827298494
+Test 70
+[70] Total Num: 3000, avg: 4.445453091456221
+Test 80
+[80] Total Num: 3000, avg: 4.613623708095076
+Completed testing for p=8
+Starting testing for p=9
+=======================>(Begin) Config of training<======================
+{
+    "train": {
+        "params": {
+            "batch_size": 512,
+            "epoch": 80,
+            "lr": 0.0005,
+            "decay": 0.5,
+            "decay_step": 60,
+            "warmup": 5
+        },
+        "save": {
+            "metapath": "/home/sqr/Code/GazeTR/exp/Transformer-6layers-CAFM-3dAngularLoss-bs512",
+            "folder": "mpii",
+            "model_name": "trans6-CAFM-3dAngularLoss-bs512",
+            "step": 10
+        },
+        "data": {
+            "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+            "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+            "header": true,
+            "name": "mpii",
+            "isFolder": true
+        },
+        "pretrain": {
+            "enable": false,
+            "path": "/userhome/share_hosts/work/Transformer/ComTrans/exp/Transformer-6layers/eth/checkpoint/Iter_50_trans6.pt",
+            "device": 0
+        },
+        "device": 1,
+        "reader": "reader"
+    }
+}
+=======================>(End) Config of training<======================
+
+=======================>(Begin) Config for test<======================
+{
+    "load": {
+        "begin_step": 10,
+        "end_step": 80,
+        "steps": 10
+    },
+    "data": {
+        "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+        "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+        "name": "mpii",
+        "header": true,
+        "isFolder": true
+    },
+    "savename": "evaluation",
+    "device": 0,
+    "reader": "reader",
+    "person": 9
+}
+=======================>(End) Config for test<======================
+-- [Read Data]: Source: ['/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label/p09.label']
+-- [Read Data]: Total num: 3000
+Test 10
+tester/leave-CAFM-3dAngularLoss.py:51: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  statedict = torch.load(
+[10] Total Num: 3000, avg: 6.2642057625682135
+Test 20
+[20] Total Num: 3000, avg: 4.6994605687445
+Test 30
+[30] Total Num: 3000, avg: 5.839720678826663
+Test 40
+[40] Total Num: 3000, avg: 5.672182393896525
+Test 50
+[50] Total Num: 3000, avg: 5.328145034666896
+Test 60
+[60] Total Num: 3000, avg: 4.967164056563462
+Test 70
+[70] Total Num: 3000, avg: 4.78422800768686
+Test 80
+[80] Total Num: 3000, avg: 5.01782293738558
+Completed testing for p=9
+Starting testing for p=10
+=======================>(Begin) Config of training<======================
+{
+    "train": {
+        "params": {
+            "batch_size": 512,
+            "epoch": 80,
+            "lr": 0.0005,
+            "decay": 0.5,
+            "decay_step": 60,
+            "warmup": 5
+        },
+        "save": {
+            "metapath": "/home/sqr/Code/GazeTR/exp/Transformer-6layers-CAFM-3dAngularLoss-bs512",
+            "folder": "mpii",
+            "model_name": "trans6-CAFM-3dAngularLoss-bs512",
+            "step": 10
+        },
+        "data": {
+            "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+            "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+            "header": true,
+            "name": "mpii",
+            "isFolder": true
+        },
+        "pretrain": {
+            "enable": false,
+            "path": "/userhome/share_hosts/work/Transformer/ComTrans/exp/Transformer-6layers/eth/checkpoint/Iter_50_trans6.pt",
+            "device": 0
+        },
+        "device": 1,
+        "reader": "reader"
+    }
+}
+=======================>(End) Config of training<======================
+
+=======================>(Begin) Config for test<======================
+{
+    "load": {
+        "begin_step": 10,
+        "end_step": 80,
+        "steps": 10
+    },
+    "data": {
+        "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+        "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+        "name": "mpii",
+        "header": true,
+        "isFolder": true
+    },
+    "savename": "evaluation",
+    "device": 0,
+    "reader": "reader",
+    "person": 10
+}
+=======================>(End) Config for test<======================
+-- [Read Data]: Source: ['/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label/p10.label']
+-- [Read Data]: Total num: 3000
+Test 10
+tester/leave-CAFM-3dAngularLoss.py:51: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  statedict = torch.load(
+[10] Total Num: 3000, avg: 6.694096287513581
+Test 20
+[20] Total Num: 3000, avg: 5.445273659657175
+Test 30
+[30] Total Num: 3000, avg: 3.680268378919071
+Test 40
+[40] Total Num: 3000, avg: 6.14106421764855
+Test 50
+[50] Total Num: 3000, avg: 4.6225100893508975
+Test 60
+[60] Total Num: 3000, avg: 4.04581609973767
+Test 70
+[70] Total Num: 3000, avg: 5.060045222567022
+Test 80
+[80] Total Num: 3000, avg: 4.780356588906019
+Completed testing for p=10
+Starting testing for p=11
+=======================>(Begin) Config of training<======================
+{
+    "train": {
+        "params": {
+            "batch_size": 512,
+            "epoch": 80,
+            "lr": 0.0005,
+            "decay": 0.5,
+            "decay_step": 60,
+            "warmup": 5
+        },
+        "save": {
+            "metapath": "/home/sqr/Code/GazeTR/exp/Transformer-6layers-CAFM-3dAngularLoss-bs512",
+            "folder": "mpii",
+            "model_name": "trans6-CAFM-3dAngularLoss-bs512",
+            "step": 10
+        },
+        "data": {
+            "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+            "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+            "header": true,
+            "name": "mpii",
+            "isFolder": true
+        },
+        "pretrain": {
+            "enable": false,
+            "path": "/userhome/share_hosts/work/Transformer/ComTrans/exp/Transformer-6layers/eth/checkpoint/Iter_50_trans6.pt",
+            "device": 0
+        },
+        "device": 1,
+        "reader": "reader"
+    }
+}
+=======================>(End) Config of training<======================
+
+=======================>(Begin) Config for test<======================
+{
+    "load": {
+        "begin_step": 10,
+        "end_step": 80,
+        "steps": 10
+    },
+    "data": {
+        "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+        "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+        "name": "mpii",
+        "header": true,
+        "isFolder": true
+    },
+    "savename": "evaluation",
+    "device": 0,
+    "reader": "reader",
+    "person": 11
+}
+=======================>(End) Config for test<======================
+-- [Read Data]: Source: ['/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label/p11.label']
+-- [Read Data]: Total num: 3000
+Test 10
+tester/leave-CAFM-3dAngularLoss.py:51: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  statedict = torch.load(
+[10] Total Num: 3000, avg: 8.294781223277237
+Test 20
+[20] Total Num: 3000, avg: 4.802392284803027
+Test 30
+[30] Total Num: 3000, avg: 5.725213728617692
+Test 40
+[40] Total Num: 3000, avg: 5.3515030596255
+Test 50
+[50] Total Num: 3000, avg: 4.601452482049989
+Test 60
+[60] Total Num: 3000, avg: 4.659982204313377
+Test 70
+[70] Total Num: 3000, avg: 4.678924237987128
+Test 80
+[80] Total Num: 3000, avg: 4.495737235335524
+Completed testing for p=11
+Starting testing for p=12
+=======================>(Begin) Config of training<======================
+{
+    "train": {
+        "params": {
+            "batch_size": 512,
+            "epoch": 80,
+            "lr": 0.0005,
+            "decay": 0.5,
+            "decay_step": 60,
+            "warmup": 5
+        },
+        "save": {
+            "metapath": "/home/sqr/Code/GazeTR/exp/Transformer-6layers-CAFM-3dAngularLoss-bs512",
+            "folder": "mpii",
+            "model_name": "trans6-CAFM-3dAngularLoss-bs512",
+            "step": 10
+        },
+        "data": {
+            "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+            "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+            "header": true,
+            "name": "mpii",
+            "isFolder": true
+        },
+        "pretrain": {
+            "enable": false,
+            "path": "/userhome/share_hosts/work/Transformer/ComTrans/exp/Transformer-6layers/eth/checkpoint/Iter_50_trans6.pt",
+            "device": 0
+        },
+        "device": 1,
+        "reader": "reader"
+    }
+}
+=======================>(End) Config of training<======================
+
+=======================>(Begin) Config for test<======================
+{
+    "load": {
+        "begin_step": 10,
+        "end_step": 80,
+        "steps": 10
+    },
+    "data": {
+        "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+        "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+        "name": "mpii",
+        "header": true,
+        "isFolder": true
+    },
+    "savename": "evaluation",
+    "device": 0,
+    "reader": "reader",
+    "person": 12
+}
+=======================>(End) Config for test<======================
+-- [Read Data]: Source: ['/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label/p12.label']
+-- [Read Data]: Total num: 3000
+Test 10
+tester/leave-CAFM-3dAngularLoss.py:51: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  statedict = torch.load(
+[10] Total Num: 3000, avg: 5.216943029777201
+Test 20
+[20] Total Num: 3000, avg: 5.216827975029195
+Test 30
+[30] Total Num: 3000, avg: 5.213976841224255
+Test 40
+[40] Total Num: 3000, avg: 6.14566864645205
+Test 50
+[50] Total Num: 3000, avg: 6.468374939981485
+Test 60
+[60] Total Num: 3000, avg: 5.630670230495768
+Test 70
+[70] Total Num: 3000, avg: 5.198440218360903
+Test 80
+[80] Total Num: 3000, avg: 5.3048898133124425
+Completed testing for p=12
+Starting testing for p=13
+=======================>(Begin) Config of training<======================
+{
+    "train": {
+        "params": {
+            "batch_size": 512,
+            "epoch": 80,
+            "lr": 0.0005,
+            "decay": 0.5,
+            "decay_step": 60,
+            "warmup": 5
+        },
+        "save": {
+            "metapath": "/home/sqr/Code/GazeTR/exp/Transformer-6layers-CAFM-3dAngularLoss-bs512",
+            "folder": "mpii",
+            "model_name": "trans6-CAFM-3dAngularLoss-bs512",
+            "step": 10
+        },
+        "data": {
+            "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+            "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+            "header": true,
+            "name": "mpii",
+            "isFolder": true
+        },
+        "pretrain": {
+            "enable": false,
+            "path": "/userhome/share_hosts/work/Transformer/ComTrans/exp/Transformer-6layers/eth/checkpoint/Iter_50_trans6.pt",
+            "device": 0
+        },
+        "device": 1,
+        "reader": "reader"
+    }
+}
+=======================>(End) Config of training<======================
+
+=======================>(Begin) Config for test<======================
+{
+    "load": {
+        "begin_step": 10,
+        "end_step": 80,
+        "steps": 10
+    },
+    "data": {
+        "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+        "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+        "name": "mpii",
+        "header": true,
+        "isFolder": true
+    },
+    "savename": "evaluation",
+    "device": 0,
+    "reader": "reader",
+    "person": 13
+}
+=======================>(End) Config for test<======================
+-- [Read Data]: Source: ['/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label/p13.label']
+-- [Read Data]: Total num: 3000
+Test 10
+tester/leave-CAFM-3dAngularLoss.py:51: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  statedict = torch.load(
+[10] Total Num: 3000, avg: 4.299089918651201
+Test 20
+[20] Total Num: 3000, avg: 4.4281700352429505
+Test 30
+[30] Total Num: 3000, avg: 4.059660864295086
+Test 40
+[40] Total Num: 3000, avg: 4.137388616742765
+Test 50
+[50] Total Num: 3000, avg: 3.9931573450671944
+Test 60
+[60] Total Num: 3000, avg: 4.604044291492727
+Test 70
+[70] Total Num: 3000, avg: 4.2254665370713305
+Test 80
+[80] Total Num: 3000, avg: 3.9249878423214923
+Completed testing for p=13
+Starting testing for p=14
+=======================>(Begin) Config of training<======================
+{
+    "train": {
+        "params": {
+            "batch_size": 512,
+            "epoch": 80,
+            "lr": 0.0005,
+            "decay": 0.5,
+            "decay_step": 60,
+            "warmup": 5
+        },
+        "save": {
+            "metapath": "/home/sqr/Code/GazeTR/exp/Transformer-6layers-CAFM-3dAngularLoss-bs512",
+            "folder": "mpii",
+            "model_name": "trans6-CAFM-3dAngularLoss-bs512",
+            "step": 10
+        },
+        "data": {
+            "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+            "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+            "header": true,
+            "name": "mpii",
+            "isFolder": true
+        },
+        "pretrain": {
+            "enable": false,
+            "path": "/userhome/share_hosts/work/Transformer/ComTrans/exp/Transformer-6layers/eth/checkpoint/Iter_50_trans6.pt",
+            "device": 0
+        },
+        "device": 1,
+        "reader": "reader"
+    }
+}
+=======================>(End) Config of training<======================
+
+=======================>(Begin) Config for test<======================
+{
+    "load": {
+        "begin_step": 10,
+        "end_step": 80,
+        "steps": 10
+    },
+    "data": {
+        "image": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Image",
+        "label": "/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label",
+        "name": "mpii",
+        "header": true,
+        "isFolder": true
+    },
+    "savename": "evaluation",
+    "device": 0,
+    "reader": "reader",
+    "person": 14
+}
+=======================>(End) Config for test<======================
+-- [Read Data]: Source: ['/home/sqr/Code/GazeTR/dataset/Processed/MPIIFaceGaze/Label/p14.label']
+-- [Read Data]: Total num: 3000
+Test 10
+tester/leave-CAFM-3dAngularLoss.py:51: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  statedict = torch.load(
+[10] Total Num: 3000, avg: 7.9349121550258355
+Test 20
+[20] Total Num: 3000, avg: 6.3135457715439784
+Test 30
+[30] Total Num: 3000, avg: 6.823579609569301
+Test 40
+[40] Total Num: 3000, avg: 6.926265289845846
+Test 50
+[50] Total Num: 3000, avg: 6.871014259558015
+Test 60
+[60] Total Num: 3000, avg: 6.934000855011707
+Test 70
+[70] Total Num: 3000, avg: 6.51569154114037
+Test 80
+[80] Total Num: 3000, avg: 7.1613129390367245
+Completed testing for p=14
+./test_sequence.sh: line 9: hmod: command not found
