@@ -1,23 +1,29 @@
 import os
-from PyPDF2 import PdfMerger
+from PyPDF2 import PdfReader, PdfWriter
 
-# 定义文件夹路径
-folder_path = r'output'  # 替换为你的文件夹路径
+# 设置文件夹路径
+folder_path = r'D:\BaiduSyncdisk\直考资料\形式语言与自动机（哈工大）\1'
 
-# 获取文件夹内的所有PDF文件，按文件名排序
-pdf_files = sorted([f for f in os.listdir(folder_path) if f.endswith('.pdf')])
+# 获取文件夹内所有的PDF文件，并按字母序排序
+pdf_files = [f for f in os.listdir(folder_path) if f.endswith('.pdf')]
+pdf_files.sort()
 
-# 创建PdfMerger对象
-merger = PdfMerger()
+# 创建PdfWriter对象，用于写入合并后的PDF
+pdf_writer = PdfWriter()
 
-# 合并PDF文件
-for pdf in pdf_files:
-    pdf_path = os.path.join(folder_path, pdf)  # 构造完整路径
-    merger.append(pdf_path)
+# 遍历所有PDF文件并添加页面
+for pdf_file in pdf_files:
+    pdf_path = os.path.join(folder_path, pdf_file)
+    pdf_reader = PdfReader(pdf_path)
 
-# 输出合并后的PDF文件
-output_pdf_path = os.path.join(folder_path, 'output.pdf')
-merger.write(output_pdf_path)
-merger.close()
+    # 添加每一页到合并文件
+    for page_num in range(len(pdf_reader.pages)):
+        page = pdf_reader.pages[page_num]
+        pdf_writer.add_page(page)
 
-print(f"PDF文件已成功合并为 {output_pdf_path}")
+# 保存合并后的PDF文件
+output_pdf_path = os.path.join(folder_path, 'merged_output.pdf')
+with open(output_pdf_path, 'wb') as output_pdf:
+    pdf_writer.write(output_pdf)
+
+print(f"所有PDF文件已成功合并并保存为：{output_pdf_path}")

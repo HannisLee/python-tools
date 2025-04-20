@@ -22,34 +22,33 @@ bar_width = 0.35
 x = np.arange(len(dropouts))
 
 # 创建柱状图
-bars1 = plt.bar(x - bar_width/2, map50, bar_width, label='mAP50(%)')
-bars2 = plt.bar(x + bar_width/2, map50_95, bar_width, label='mAP50-95(%)')
+bars1 = plt.bar(x - bar_width / 2, map50, bar_width, label='mAP50(%)')
+bars2 = plt.bar(x + bar_width / 2, map50_95, bar_width, label='mAP50-95(%)')
 
 # 在柱子上添加数值标签，增大字体大小
 for bar in bars1:
     height = bar.get_height()
-    plt.text(bar.get_x() + bar.get_width()/2., height + 0.005,
-            f'{height:.3f}', ha='center', va='bottom', fontsize=13)
-            
+    plt.text(bar.get_x() + bar.get_width() / 2., height + 0.005,
+             f'{height:.3f}', ha='center', va='bottom', fontsize=13)
+
 for bar in bars2:
     height = bar.get_height()
-    plt.text(bar.get_x() + bar.get_width()/2., height + 0.005,
-            f'{height:.3f}', ha='center', va='bottom', fontsize=13)
+    plt.text(bar.get_x() + bar.get_width() / 2., height + 0.005,
+             f'{height:.3f}', ha='center', va='bottom', fontsize=13)
 
-# 设置图表标题和轴标签，增大字体大小
-plt.title('不同dropout数值的消融实验结果', fontsize=18)
+# 设置轴标签，增大字体大小
 plt.xlabel('dropout数值', fontsize=16)
 plt.ylabel('mAP值', fontsize=16)
 plt.xticks(x, dropouts, fontsize=15)
 plt.yticks(fontsize=15)
 
-# 添加图例，移动到底部中央位置
-plt.legend(loc='lower center', bbox_to_anchor=(0.5, -0.20), fontsize=15, ncol=2)
+# 添加图例，移动到上方中央位置
+plt.legend(loc='upper center', bbox_to_anchor=(0.5, 1.15), fontsize=15, ncol=2)
 
-# 调整标题位置，确保在图表正上方
+# 调整图表布局
 plt.tight_layout()
-plt.subplots_adjust(top=0.9)  # 为标题留出空间
-plt.title('不同dropout数值的消融实验结果', fontsize=18, pad=15)  # 重新设置标题并增加padding
+
+# 保存图表
 plt.savefig('dropout_ablation_results.png', dpi=300)
 
 # PyCharm中可能不需要调用show()

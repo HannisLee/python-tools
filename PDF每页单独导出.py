@@ -86,8 +86,8 @@ def crop_pdf(input_pdf_path, width_percent, height_percent):
 
 def main1():
     # 示例调用
-    input_pdf_path = r"D:\BaiduSyncdisk\李涵论文\大论文.pdf"  # 输入的 PDF 文件路径
-    output_folder = r"D:\BaiduSyncdisk\李涵论文\大论文pdf导出"  # 输出文件夹路径
+    input_pdf_path = r"D:\BaiduSyncdisk\李涵论文\大论文\大论文.pdf"  # 输入的 PDF 文件路径
+    output_folder = r"D:\BaiduSyncdisk\李涵论文\大论文\大论文pdf导出"  # 输出文件夹路径
     page_names = ["filrv1",
                   "filrv2",
                   "llvip",
@@ -113,6 +113,7 @@ def main1():
                   "pool",
                   "multi_head_attention",
                   "CNN",
+                  "vit",
                   ]  # 每个页面的名称
 
     # 导出每一页为单独的 PDF
@@ -123,7 +124,7 @@ def main1():
         "filrv1.pdf": (0.62, 0.58),
         "filrv2.pdf": (0.62, 0.58),
         "llvip.pdf": (0.62, 0.58),
-        "resnet18.pdf": (0.97, 0.42),
+        "resnet18.pdf": (0.7, 0.85),
         "residual_block.pdf": (0.2, 0.68),
         "bottleneck.pdf": (0.7, 0.5),
         "structure.pdf": (0.65, 0.85),
@@ -141,10 +142,11 @@ def main1():
         "Heatmap1.pdf": (0.85, 0.85),
         "Heatmap2.pdf": (0.85, 0.85),
         "erf.pdf": (0.95, 0.7),
-        "conv_process.pdf": (0.95, 0.7),
+        "conv_process.pdf": (0.95, 0.6),
         "pool.pdf": (0.45, 0.4),
         "multi_head_attention.pdf": (0.95, 0.7),
         "CNN.pdf": (0.95, 0.77 ),
+        "vit.pdf": (0.99, 0.95),
         # 其他文件的裁剪参数
     }
 

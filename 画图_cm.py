@@ -60,7 +60,7 @@ ax2.set_xticks(x)
 ax2.set_xticklabels(channels)
 
 # 设置总标题
-fig.suptitle('不同中间通道数值的消融实验结果', fontsize=18, y=0.98)
+# fig.suptitle('不同中间通道数值的消融实验结果', fontsize=18, y=0.98)
 
 # 调整布局
 plt.tight_layout()
@@ -70,4 +70,4 @@ plt.subplots_adjust(top=0.93)
 plt.savefig('channel_ablation_results_split_y.png', dpi=300, bbox_inches='tight')
 
 # 显示图片
-plt.show()
+# plt.show()

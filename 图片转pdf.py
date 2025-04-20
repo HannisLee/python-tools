@@ -113,13 +113,13 @@ def merge_pdfs(pdf_paths, output_pdf_path):
 # 使用示例
 if __name__ == "__main__":
     # 单张图片转PDF
-    # convert_images_to_pdf(["image.jpg"], "output_single.pdf")
+    convert_images_to_pdf(["E:\Photos\托业.jpg"], "output_single.pdf")
     
     # 多张图片合并为一个PDF（每张图片一页）
-    image_list = [r"D:\Dev\3.png", r"D:\Dev\4.png", r"D:\Dev\5.png",
-    r"D:\Dev\6.png",r"D:\Dev\7.png",r"D:\Dev\8.png",r"D:\Dev\9.png"]
-    convert_images_to_pdf(image_list, "output_multiple.pdf")
-    
+    # image_list = [r"D:\Dev\3.png", r"D:\Dev\4.png", r"D:\Dev\5.png",
+    # r"D:\Dev\6.png",r"D:\Dev\7.png",r"D:\Dev\8.png",r"D:\Dev\9.png"]
+    # convert_images_to_pdf(image_list, "output_multiple.pdf")
+    #
     # 合并多个PDF文件
     # pdf_list = ["document1.pdf", "document2.pdf"]
     # merge_pdfs(pdf_list, "merged_documents.pdf")

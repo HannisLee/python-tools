@@ -35,9 +35,9 @@ for bar in bars2:
             f'{height:.3f}', ha='center', va='bottom', fontsize=9)
 
 # 设置图表标题和轴标签
-plt.title('不同numhead数量的消融实验结果')
-plt.xlabel('numhead数量')
-plt.ylabel('mAP值')
+# plt.title('不同numhead数量的消融实验结果')
+plt.xlabel('numhead数量', fontsize=16)
+plt.ylabel('mAP值', fontsize=16)
 plt.xticks(x, numheads)
 
 # 添加图例，并移动到上方中央位置，不会挡住柱子
